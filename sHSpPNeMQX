@@ -1,0 +1,16 @@
+import random
+
+def random_numbers():
+    numbers = []
+    for _ in range(10):
+        numbers.append(random.randint(1, 100))
+    return numbers
+
+def find_max(numbers):
+    max_num = max(numbers)
+    return max_num
+
+numbers = random_numbers()
+max_number = find_max(numbers)
+print(f"The list of numbers is: {numbers}")
+print(f"The maximum number is: {max_number}")
